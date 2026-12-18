@@ -1,0 +1,7 @@
+.env
+__pycache__/
+*.pyc
+scheduler.db
+.venv/
+venv/
+.DS_Store
